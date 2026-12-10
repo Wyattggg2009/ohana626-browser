@@ -53,7 +53,7 @@ function authView(error='') {
     </div><label for="password">Access password</label><input id="password" class="field" name="password" type="password" minlength="6" autocomplete="current-password" placeholder="Enter your password" required>
     <button class="primary" type="submit" ${busy?'disabled':''}>${busy?'AUTHENTICATING…':'GRANT ACCESS'}</button></form>
     <p class="small muted" style="margin-top:18px">No email address is requested. Accounts are verified securely by Supabase.</p>
-  </section><p class="footer">CLASSIFIED // NOT A REAL GALACTIC FEDERATION SYSTEM</p></main>`;
+  </section><p class="footer">CLASSIFIED // NOT A REAL GALACTIC FEDERATION SYSTEM<br>Built by Goldtide 14</p></main>`;
 }
 
 function shell(content, title='INVESTIGATION TERMINAL') {
@@ -63,7 +63,7 @@ function shell(content, title='INVESTIGATION TERMINAL') {
  root.innerHTML = `<div class="wrap"><header class="topbar"><a href="#/dashboard" class="brand">✦ PROJECT <span>OHANA-626</span></a><div class="top-actions"><span class="tag">${role==='admin'?'AGENT WYATT // ADMIN':'AGENT BUNNY // PLAYER'}</span><button class="secondary" data-action="logout">Exit</button></div></header>
  <nav class="nav" aria-label="Primary navigation">${links.map(([p,l])=>`<a href="#${p}" class="${path===p || path.startsWith(p+'/')?'active':''}">${l}</a>`).join('')}</nav>
  ${banner()}<main><div class="kicker" style="margin-bottom:12px">${esc(title)} // 626-A</div>${content}</main>
- <footer class="footer">Federation archive • November 30 – December 14, 2026 • Created with care by Agent Wyatt</footer></div>`;
+ <footer class="footer">Federation archive • November 30 – December 14, 2026 • Created with care by Agent Wyatt<br>Built by Goldtide 14</footer></div>`;
  document.querySelectorAll('[data-qr]').forEach(el => {
   if (!window.QRCode) {el.innerHTML = '<span style="color:#111">QR unavailable — use the link below.</span>';return;}
   try {new window.QRCode(el,{text:el.dataset.qr,width:154,height:154,correctLevel:window.QRCode.CorrectLevel.M});}
